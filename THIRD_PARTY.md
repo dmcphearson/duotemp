@@ -17,7 +17,7 @@ duoTemp Weather has no third-party code packages: no Swift packages, CocoaPods o
 
 **MET Norway.** CC BY 4.0 allows commercial use and adaptation with credit. The app credits "MET Norway" in the sources footer, links the licence, shows the fetch time, and follows the terms of service: an identifying User-Agent, cached responses that honour `Expires` and `If-Modified-Since`, and coordinates rounded to two decimals. MET asks apps with many users to call through their own proxy: duoTemp's App Store builds use one (`proxy/`, a Cloudflare Worker), and builds from source call MET directly unless configured otherwise.
 
-**WeatherKit.** Wherever Apple data is shown, Apple requires its Apple Weather mark and a link to its legal attribution page; the app shows both in the sources footer. Weather alerts, if ever added, must link to Apple's alert page and must not be altered. Whether Apple allows its data to be shown beside another provider's, as the detail screen does, is not settled in the public attribution guidance and needs a check of the licence agreement's WeatherKit section before App Store submission.
+**WeatherKit.** Wherever Apple data is shown, Apple requires its Apple Weather mark and a link to its legal attribution page; the app shows both in the sources footer. Weather alerts come from WeatherKit: the app shows each alert's summary, region and source unaltered, and links to Apple's page for it (`detailsURL`). Whether Apple allows its data beside another provider's, as the detail screen shows it, is not settled in the public attribution guidance; App Review has approved builds that do this, which is not the same as the licence agreement's WeatherKit section allowing it.
 
 ## Apple frameworks
 
