@@ -17,4 +17,4 @@ The icon is a degree ring on the horizon: warm sun above, its reflection drawn a
 
 Regenerate the SVGs and the app icon's layers with `python3 Brand/build_brand.py Brand/svg` (needs fontTools; Outfit is in `fonts/`, SIL OFL). Open `AppIcon.icon` in Icon Composer to adjust its glass settings; quit it before regenerating, or it may save its copy over the new layers. PNGs are rendered from the SVGs with headless Chrome.
 
-These files are © David McPhearson, all rights reserved, and are not covered by the repository's Apache License (see the main README). The Outfit font keeps its own SIL Open Font License.
+These files are © David McPhearson, all rights reserved, and are not covered by the repository's GPL-3.0 licence (see the main README). The Outfit font keeps its own SIL Open Font License.
