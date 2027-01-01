@@ -12,7 +12,7 @@ APP_ID = "J479S78JUN.me.mcphearson.duotemp"
 ATTEST_MODE = "enforce"
 
 # Counts of App Attest token status (valid, missing, invalid) and nothing else, for deciding when to enforce.
-# Read with the SQL API; see CLAUDE.md.
+# Read with the SQL API; see AGENTS.md.
 [[analytics_engine_datasets]]
 binding = "TOKEN_STATUS"
 dataset = "duotemp_token_status"
